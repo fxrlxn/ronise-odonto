@@ -1,0 +1,747 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Ronise Borges | Endodontia especializada em São José dos Campos</title>
+<meta name="description" content="Tratamento de canal indolor e diagnóstico preciso com a Dra. Ronise Borges, especialista em Endodontia pela UNESP, em São José dos Campos.">
+<meta name="theme-color" content="#17303F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23D8ECE7'/%3E%3Cpath d='M32 14c5 0 8 4 8 9 0 6-3 10-3 16 0 5 2 9-2 9-3 0-3-4-4-9-1-4-2-4-3 0-1 5-1 9-4 9-4 0-2-4-2-9 0-6-3-10-3-16 0-5 3-9 8-9 1.5 0 2.5 1 3 2 .5-1 1.5-2 3-2 1 1 1 1-.5 2z' fill='%2317303F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy: #17303F;
+    --navy-soft: #234258;
+    --floss: #4F8FC0;
+    --mint: #D8ECE7;
+    --mint-deep: #BEE0D9;
+    --porcelain: #F7FAF9;
+    --cyan: #12B7C4;
+    --cyan-deep: #0D93A0;
+    --ice: #8FD9E3;
+    --ink: #10262F;
+    --font-display: "Fraunces", Georgia, serif;
+    --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    --container: 1180px;
+  }
+
+  *,*::before,*::after{ box-sizing: border-box; }
+  html{ scroll-behavior: smooth; }
+  body{
+    margin:0;
+    font-family: var(--font-body);
+    color: var(--ink);
+    background: var(--porcelain);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  img{ max-width:100%; display:block; }
+  a{ color: inherit; }
+
+  :focus-visible{
+    outline: 3px solid var(--cyan);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  .wrap{
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* ---------- NAV ---------- */
+  .nav{
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(247, 250, 249, 0.85);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(23, 48, 63, 0.08);
+  }
+  .nav-inner{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding: 14px 0;
+  }
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-family: var(--font-display);
+    font-weight:600;
+    font-size: 1.05rem;
+    color: var(--navy);
+    text-decoration:none;
+    letter-spacing:.2px;
+  }
+  .brand svg{ width:30px; height:30px; flex-shrink:0; }
+  .brand-sub{
+    display:block;
+    font-family: var(--font-body);
+    font-weight:600;
+    font-size: .62rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--floss);
+    margin-top: 1px;
+  }
+  .nav-cta{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    background: var(--navy);
+    color: var(--porcelain);
+    padding: 10px 18px;
+    border-radius: 999px;
+    text-decoration:none;
+    font-weight:600;
+    font-size:.88rem;
+    transition: transform .25s ease, background .25s ease;
+    white-space:nowrap;
+  }
+  .nav-cta:hover{ background: var(--floss); transform: translateY(-1px); }
+  .nav-cta svg{ width:16px; height:16px; }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    overflow:hidden;
+    padding: 56px 0 64px;
+    background:
+      linear-gradient(100deg, rgba(11,28,38,.95) 0%, rgba(11,28,38,.86) 32%, rgba(11,28,38,.52) 58%, rgba(11,28,38,.18) 100%),
+      url('background.jpg') center 38% / cover no-repeat,
+      var(--navy);
+  }
+  @media (max-width: 959px){
+    .hero{
+      background:
+        linear-gradient(180deg, rgba(11,28,38,.93) 0%, rgba(11,28,38,.9) 55%, rgba(11,28,38,.96) 100%),
+        url('background.jpg') center 30% / cover no-repeat,
+        var(--navy);
+    }
+  }
+  .hero-grid{
+    display:grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    align-items:center;
+  }
+  @media (min-width: 960px){
+    .hero-grid{ grid-template-columns: 1.05fr .95fr; gap: 56px; }
+  }
+
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-size:.75rem;
+    font-weight:700;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color: var(--ice);
+    background: rgba(255,255,255,.07);
+    border: 1px solid rgba(255,255,255,.22);
+    padding: 7px 14px;
+    border-radius: 999px;
+  }
+  .eyebrow .dot{
+    width:6px; height:6px; border-radius:50%;
+    background: var(--cyan);
+    box-shadow: 0 0 0 3px rgba(18,183,196,.28);
+  }
+
+  h1{
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: clamp(2.1rem, 4.6vw, 3.4rem);
+    line-height: 1.12;
+    color: var(--porcelain);
+    margin: 20px 0 18px;
+    max-width: 15ch;
+  }
+  h1 em{
+    font-style: normal;
+    color: var(--ice);
+    background: linear-gradient(180deg, transparent 66%, rgba(18,183,196,.35) 66%);
+  }
+
+  .lede{
+    font-size: clamp(1.02rem, 1.6vw, 1.18rem);
+    line-height: 1.6;
+    color: rgba(216,236,231,.82);
+    max-width: 46ch;
+    margin: 0 0 30px;
+  }
+
+  .hero-cta-row{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap: 18px;
+    margin-bottom: 30px;
+  }
+  .cta-primary{
+    position:relative;
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    background: var(--cyan);
+    color: #04262A;
+    font-weight:700;
+    font-size: 1rem;
+    padding: 16px 26px;
+    border-radius: 12px;
+    text-decoration:none;
+    box-shadow: 0 10px 26px -8px rgba(18,183,196,.6);
+    transition: transform .25s cubic-bezier(.2,.8,.2,1), box-shadow .25s ease, background .25s ease;
+  }
+  .cta-primary svg{ width:20px; height:20px; transition: transform .3s ease; }
+  .cta-primary:hover{
+    background: var(--ice);
+    transform: translateY(-3px);
+    box-shadow: 0 16px 32px -8px rgba(143,217,227,.6);
+  }
+  .cta-primary:hover svg{ transform: translateX(3px) rotate(6deg); }
+  .cta-primary:active{ transform: translateY(-1px); }
+
+  .cta-note{
+    font-size: .84rem;
+    color: rgba(216,236,231,.75);
+    display:flex;
+    align-items:center;
+    gap:8px;
+  }
+  .cta-note svg{ width:16px; height:16px; color: var(--cyan); flex-shrink:0; }
+
+  .trust-strip{
+    display:flex;
+    flex-wrap:wrap;
+    gap: 22px 30px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(255,255,255,.15);
+  }
+  .trust-item{
+    display:flex;
+    flex-direction:column;
+    gap:2px;
+  }
+  .trust-num{
+    font-family: var(--font-display);
+    font-weight:600;
+    font-size: 1.5rem;
+    color: var(--porcelain);
+  }
+  .trust-label{
+    font-size: .74rem;
+    color: rgba(216,236,231,.65);
+    letter-spacing:.02em;
+  }
+
+  /* ---------- HERO VISUAL PANEL ---------- */
+  .hero-visual{
+    position:relative;
+    min-height: 420px;
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content:center;
+    gap: 18px;
+  }
+
+  .signal-card{
+    position:relative;
+    width: min(300px, 100%);
+    background: rgba(15,37,48,.55);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: 20px;
+    padding: 22px 22px 18px;
+    box-shadow: 0 24px 44px -20px rgba(0,0,0,.55);
+    z-index: 1;
+  }
+  .signal-labels{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom: 12px;
+    font-family: "Menlo","Consolas",monospace;
+    font-size: .62rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+  }
+  .signal-labels .before{ color: rgba(216,236,231,.5); }
+  .signal-labels .after{ color: var(--cyan); font-weight:700; }
+  .signal-stage{ width:100%; }
+  .signal-stage svg{ width:100%; height:auto; display:block; overflow:visible; }
+
+  .signal-line{
+    fill:none;
+    stroke: url(#signalGradient);
+    stroke-width: 2.4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transition: stroke-dashoffset 2.1s cubic-bezier(.25,.7,.25,1);
+  }
+  .signal-dot{
+    fill: var(--cyan);
+    opacity: 0;
+    transform-origin: center;
+    animation: signal-pulse 2.4s ease-in-out 2.3s infinite;
+  }
+  @keyframes signal-pulse{
+    0%, 100%{ opacity:.55; transform: scale(1); }
+    50%{ opacity:1; transform: scale(1.7); }
+  }
+  .signal-caption{
+    margin: 12px 0 0;
+    font-size: .74rem;
+    color: rgba(216,236,231,.62);
+    text-align:center;
+  }
+
+  .floating-card{
+    background: rgba(247,250,249,.96);
+    color: var(--navy);
+    border-radius: 14px;
+    padding: 12px 16px;
+    font-size:.78rem;
+    font-weight:700;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    box-shadow: 0 14px 30px -10px rgba(0,0,0,.4);
+    z-index:2;
+    width: min(300px, 100%);
+    animation: float-bob 5.5s ease-in-out infinite;
+  }
+  .floating-card svg{ width:18px; height:18px; color: var(--cyan-deep); flex-shrink:0; }
+  .card-top{ animation-delay: 0s; }
+  .card-bottom{
+    flex-direction:row;
+    align-items:baseline;
+    gap:8px;
+    animation-delay: 1.6s;
+  }
+  .card-bottom .big{ font-family: var(--font-display); font-size:1.15rem; color:var(--cyan-deep); }
+  .card-bottom .small{ font-weight:500; color: var(--navy-soft); font-size:.72rem; }
+
+  @keyframes float-bob{
+    0%, 100%{ transform: translateY(0); }
+    50%{ transform: translateY(-7px); }
+  }
+
+  /* stagger reveal on load */
+  .reveal-init{
+    opacity:0;
+    transform: translateY(18px);
+    animation: rise .7s cubic-bezier(.2,.7,.2,1) forwards;
+  }
+  .reveal-init.d1{ animation-delay: .05s; }
+  .reveal-init.d2{ animation-delay: .18s; }
+  .reveal-init.d3{ animation-delay: .32s; }
+  .reveal-init.d4{ animation-delay: .46s; }
+  .reveal-init.d5{ animation-delay: .6s; }
+  .reveal-init.d6{ animation-delay: .74s; }
+  @keyframes rise{ to{ opacity:1; transform:none; } }
+
+  @media (prefers-reduced-motion: reduce){
+    .reveal-init, .floating-card, .signal-dot{ animation: none !important; opacity:1 !important; transform:none !important; }
+    .signal-line{ transition: none !important; }
+    html{ scroll-behavior:auto; }
+  }
+
+  /* ---------- WIREFRAME STRIP ---------- */
+  .wireframe{
+    position:relative;
+    padding: 70px 0 84px;
+    background: var(--navy);
+    color: var(--mint);
+  }
+  .wireframe::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background-image:
+      linear-gradient(rgba(216,236,231,.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(216,236,231,.05) 1px, transparent 1px);
+    background-size: 34px 34px;
+    pointer-events:none;
+  }
+  .wf-head{
+    position:relative;
+    text-align:center;
+    max-width: 560px;
+    margin: 0 auto 44px;
+  }
+  .wf-label{
+    display:inline-block;
+    font-family: "Menlo","Consolas",monospace;
+    font-size:.72rem;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color: var(--floss);
+    border: 1px dashed rgba(79,143,192,.5);
+    padding: 6px 14px;
+    border-radius: 999px;
+    margin-bottom: 16px;
+  }
+  .wf-title{
+    font-family: var(--font-display);
+    font-weight:500;
+    font-size: clamp(1.3rem, 2.6vw, 1.7rem);
+    color: var(--porcelain);
+    margin: 0 0 10px;
+  }
+  .wf-sub{
+    font-size:.92rem;
+    color: rgba(216,236,231,.65);
+    margin:0;
+  }
+
+  .wf-grid{
+    position:relative;
+    display:grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  @media (min-width: 640px){
+    .wf-grid{ grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (min-width: 1000px){
+    .wf-grid{ grid-template-columns: repeat(3, 1fr); }
+  }
+
+  .wf-card{
+    border: 1px dashed rgba(216,236,231,.32);
+    border-radius: 14px;
+    padding: 20px 20px 22px;
+    background: rgba(216,236,231,.03);
+    opacity: 0;
+    transform: translateY(14px);
+    transition: opacity .6s ease, transform .6s ease;
+  }
+  .wf-card.is-visible{ opacity:1; transform:none; }
+
+  .wf-card-top{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-bottom: 14px;
+  }
+  .wf-index{
+    font-family: "Menlo","Consolas",monospace;
+    font-size:.72rem;
+    color: rgba(216,236,231,.45);
+    letter-spacing:.05em;
+  }
+  .wf-tag{
+    font-family: "Menlo","Consolas",monospace;
+    font-size:.62rem;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    color: var(--ice);
+    opacity:.85;
+    border: 1px dashed rgba(143,217,227,.4);
+    padding: 3px 8px;
+    border-radius: 999px;
+  }
+  .wf-name{
+    font-family: var(--font-display);
+    font-weight:600;
+    font-size: 1.15rem;
+    color: var(--porcelain);
+    margin: 0 0 8px;
+  }
+  .wf-desc{
+    font-size:.85rem;
+    line-height:1.55;
+    color: rgba(216,236,231,.6);
+    margin:0;
+  }
+  .wf-placeholder-lines{
+    margin-top:16px;
+    display:flex;
+    flex-direction:column;
+    gap:7px;
+  }
+  .wf-placeholder-lines span{
+    display:block;
+    height: 6px;
+    border-radius: 3px;
+    background: repeating-linear-gradient(90deg, rgba(216,236,231,.14) 0 6px, transparent 6px 10px);
+  }
+  .wf-placeholder-lines span:nth-child(1){ width: 92%; }
+  .wf-placeholder-lines span:nth-child(2){ width: 68%; }
+
+  .wf-card.final{
+    border-style: solid;
+    border-color: rgba(18,183,196,.55);
+    background: rgba(18,183,196,.06);
+  }
+  .wf-card.final .wf-tag{
+    color: var(--cyan);
+    border-color: rgba(18,183,196,.5);
+  }
+
+  .wf-foot{
+    text-align:center;
+    margin-top: 40px;
+    font-size:.78rem;
+    color: rgba(216,236,231,.4);
+    font-family: "Menlo","Consolas",monospace;
+    letter-spacing:.03em;
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#topo">
+      <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <circle cx="20" cy="20" r="20" fill="#D8ECE7"/>
+        <path d="M20 9c3.4 0 5.4 2.6 5.4 6 0 3.9-1.9 6.4-1.9 10.2 0 3.1 1.2 5.7-1.3 5.7-1.9 0-1.9-2.5-2.5-5.6-.6-2.7-1.3-2.7-1.9 0-.6 3.1-.6 5.6-2.5 5.6-2.5 0-1.3-2.6-1.3-5.7 0-3.8-1.9-6.3-1.9-10.2 0-3.4 2-6 5.4-6 .9 0 1.6.6 1.9 1.2.3-.6 1-1.2 1.9-1.2z" fill="#17303F"/>
+      </svg>
+      <span>
+        Dra. Ronise Borges
+        <span class="brand-sub">Endodontia</span>
+      </span>
+    </a>
+    <a class="nav-cta" href="https://wa.me/551237972222?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.4-2 1.5-.5.1-1.2.2-3.7-.8-3.1-1.2-5-4.4-5.2-4.6-.1-.2-1.2-1.6-1.2-3.1 0-1.5.8-2.2 1-2.5.3-.3.6-.4.9-.4h.6c.2 0 .5 0 .7.6.3.7.9 2.3 1 2.5.1.2.1.4 0 .6-.3.6-.6.9-.9 1.3-.2.2-.3.5-.1.8.7 1.2 1.5 2.1 2.6 2.8.7.5 1.2.7 1.5.8.3.1.5.1.7-.1.3-.4.7-1 1-1.4.2-.3.5-.3.8-.2.3.1 2 1 2.3 1.1.3.2.5.2.6.3.1.3.1.9-.1 1.5Z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+  </div>
+</header>
+
+<main id="topo">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow reveal-init d1"><span class="dot"></span> Especialista em Endodontia · São José dos Campos</span>
+
+        <h1 class="reveal-init d2">Tratar a raiz da dor com a <em>delicadeza</em> que ela pede.</h1>
+
+        <p class="lede reveal-init d3">
+          Diagnóstico preciso e tratamento de canal indolor com a Dra. Ronise Borges,
+          formada e especializada pela UNESP. Cuidado técnico, humano e sem surpresas,
+          do primeiro sintoma ao sorriso resolvido.
+        </p>
+
+        <div class="hero-cta-row reveal-init d4">
+          <a class="cta-primary" href="https://wa.me/551237972222?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.4-2 1.5-.5.1-1.2.2-3.7-.8-3.1-1.2-5-4.4-5.2-4.6-.1-.2-1.2-1.6-1.2-3.1 0-1.5.8-2.2 1-2.5.3-.3.6-.4.9-.4h.6c.2 0 .5 0 .7.6.3.7.9 2.3 1 2.5.1.2.1.4 0 .6-.3.6-.6.9-.9 1.3-.2.2-.3.5-.1.8.7 1.2 1.5 2.1 2.6 2.8.7.5 1.2.7 1.5.8.3.1.5.1.7-.1.3-.4.7-1 1-1.4.2-.3.5-.3.8-.2.3.1 2 1 2.3 1.1.3.2.5.2.6.3.1.3.1.9-.1 1.5Z"/></svg>
+            Agendar consulta pelo WhatsApp
+          </a>
+          <span class="cta-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 8v4l3 2" stroke-linecap="round"/><circle cx="12" cy="12" r="9"/></svg>
+            Resposta em poucos minutos, em horário comercial
+          </span>
+        </div>
+
+        <div class="trust-strip reveal-init d5">
+          <div class="trust-item">
+            <span class="trust-num" data-count-to="7600" data-suffix="+">0</span>
+            <span class="trust-label">pacientes atendidos</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-num" data-count-to="30" data-suffix=" mil+">0</span>
+            <span class="trust-label">procedimentos realizados</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-num">UNESP</span>
+            <span class="trust-label">formação e especialização</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal-init d6">
+        <div class="floating-card card-top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-4.6-9.5-9C.6 8 2 3.5 6 3c2 0 3.4 1.2 6 3.4C14.6 4.2 16 3 18 3c4 0 5.4 4.5 3.5 9-2.5 4.4-9.5 9-9.5 9Z" stroke-linejoin="round"/></svg>
+          Diagnóstico indolor
+        </div>
+
+        <div class="signal-card" aria-hidden="true">
+          <div class="signal-labels">
+            <span class="before">Sinal de dor</span>
+            <span class="after">Alívio</span>
+          </div>
+          <div class="signal-stage">
+            <svg viewBox="0 0 320 100" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="signalGradient" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#4F8FC0"/>
+                  <stop offset="55%" stop-color="#4F8FC0"/>
+                  <stop offset="100%" stop-color="#12B7C4"/>
+                </linearGradient>
+              </defs>
+              <path class="signal-line" d="M0,50 L16,20 L28,76 L42,18 L54,74 L66,24 L78,68 L90,32 L100,58 L110,40 L120,50 C132,38 140,60 154,50 C170,40 178,60 192,50 C208,42 216,58 230,50 C246,44 252,56 266,50 C282,46 288,54 320,50"/>
+              <circle class="signal-dot" cx="320" cy="50" r="4"/>
+            </svg>
+          </div>
+          <p class="signal-caption">Do sintoma à calma, com precisão no diagnóstico.</p>
+        </div>
+
+        <div class="floating-card card-bottom">
+          <span class="big">96%</span>
+          <span class="small">de tratamentos sem retorno por dor</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wireframe" aria-label="Prévia esquemática das demais seções do site">
+    <div class="wrap">
+      <div class="wf-head">
+        <span class="wf-label">Estrutura completa do projeto</span>
+        <h2 class="wf-title">O que vem depois do primeiro contato</h2>
+        <p class="wf-sub">Abaixo, o esqueleto das seções que compõem o site completo. Sem conteúdo final, apenas a arquitetura da jornada até o agendamento.</p>
+      </div>
+
+      <div class="wf-grid">
+        <article class="wf-card" data-wf>
+          <div class="wf-card-top">
+            <span class="wf-index">01 / SOBRE</span>
+            <span class="wf-tag">esboço</span>
+          </div>
+          <h3 class="wf-name">Sobre a Dra. Ronise</h3>
+          <p class="wf-desc">Formação pela UNESP, trajetória e abordagem humanizada em endodontia.</p>
+          <div class="wf-placeholder-lines"><span></span><span></span></div>
+        </article>
+
+        <article class="wf-card" data-wf>
+          <div class="wf-card-top">
+            <span class="wf-index">02 / SERVIÇOS</span>
+            <span class="wf-tag">esboço</span>
+          </div>
+          <h3 class="wf-name">Especialidades</h3>
+          <p class="wf-desc">Endodontia, dentística, periodontia, prótese, implantodontia e ortodontia.</p>
+          <div class="wf-placeholder-lines"><span></span><span></span></div>
+        </article>
+
+        <article class="wf-card" data-wf>
+          <div class="wf-card-top">
+            <span class="wf-index">03 / PROCESSO</span>
+            <span class="wf-tag">esboço</span>
+          </div>
+          <h3 class="wf-name">Metodologia</h3>
+          <p class="wf-desc">Diagnóstico, planejamento e tratamento em três etapas claras.</p>
+          <div class="wf-placeholder-lines"><span></span><span></span></div>
+        </article>
+
+        <article class="wf-card" data-wf>
+          <div class="wf-card-top">
+            <span class="wf-index">04 / PROVA SOCIAL</span>
+            <span class="wf-tag">esboço</span>
+          </div>
+          <h3 class="wf-name">Números & Depoimentos</h3>
+          <p class="wf-desc">Trajetória em atendimentos e relatos reais de pacientes.</p>
+          <div class="wf-placeholder-lines"><span></span><span></span></div>
+        </article>
+
+        <article class="wf-card" data-wf>
+          <div class="wf-card-top">
+            <span class="wf-index">05 / CONTATO</span>
+            <span class="wf-tag">esboço</span>
+          </div>
+          <h3 class="wf-name">Localização & Contato</h3>
+          <p class="wf-desc">Endereço no Hyde Park, mapa e canais diretos de atendimento.</p>
+          <div class="wf-placeholder-lines"><span></span><span></span></div>
+        </article>
+
+        <article class="wf-card final" data-wf>
+          <div class="wf-card-top">
+            <span class="wf-index">06 / CONVERSÃO</span>
+            <span class="wf-tag">esboço</span>
+          </div>
+          <h3 class="wf-name">Chamada final</h3>
+          <p class="wf-desc">Último convite direto para agendar a consulta pelo WhatsApp.</p>
+          <div class="wf-placeholder-lines"><span></span><span></span></div>
+        </article>
+      </div>
+
+      <p class="wf-foot">// prévia de prospecção, conteúdo completo desenvolvido na próxima etapa</p>
+    </div>
+  </section>
+</main>
+
+<script>
+  (function(){
+    var line = document.querySelector('.signal-line');
+    if(line){
+      var len = line.getTotalLength();
+      line.style.strokeDasharray = len;
+      line.style.strokeDashoffset = len;
+      requestAnimationFrame(function(){
+        requestAnimationFrame(function(){
+          line.style.strokeDashoffset = 0;
+        });
+      });
+    }
+  })();
+
+  (function(){
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var counters = document.querySelectorAll('[data-count-to]');
+
+    function animateCounter(el){
+      var target = parseInt(el.getAttribute('data-count-to'), 10);
+      var suffix = el.getAttribute('data-suffix') || '';
+
+      if(reduceMotion){
+        el.textContent = target.toLocaleString('pt-BR') + suffix;
+        return;
+      }
+
+      var duration = 1700;
+      var start = null;
+
+      function step(timestamp){
+        if(start === null) start = timestamp;
+        var progress = Math.min((timestamp - start) / duration, 1);
+        var eased = 1 - Math.pow(1 - progress, 3);
+        var current = Math.floor(eased * target);
+        el.textContent = current.toLocaleString('pt-BR') + suffix;
+        if(progress < 1){
+          requestAnimationFrame(step);
+        } else {
+          el.textContent = target.toLocaleString('pt-BR') + suffix;
+        }
+      }
+      requestAnimationFrame(step);
+    }
+
+    setTimeout(function(){
+      counters.forEach(animateCounter);
+    }, 850);
+  })();
+
+  (function(){
+    var cards = document.querySelectorAll('[data-wf]');
+    if(!('IntersectionObserver' in window)){
+      cards.forEach(function(c){ c.classList.add('is-visible'); });
+      return;
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry, i){
+        if(entry.isIntersecting){
+          var el = entry.target;
+          var idx = Array.prototype.indexOf.call(cards, el);
+          setTimeout(function(){ el.classList.add('is-visible'); }, (idx % 6) * 110);
+          io.unobserve(el);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
+
+    cards.forEach(function(c){ io.observe(c); });
+  })();
+</script>
+
+</body>
+</html>
